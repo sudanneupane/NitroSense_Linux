@@ -1,0 +1,7 @@
+# Acer Nitro AN515-44 keyboard backlight hotkeys (Fn+F9 / Fn+F10).
+# nitrosense_wmi mirrors E0 6F / E0 70 via i8042_install_filter to WMI, so
+# map these scancodes to 'unknown' in atkbd to stop dmesg unknown-key spam
+# and avoid E0 6F firing screen KEY_BRIGHTNESSDOWN.
+evdev:atkbd:dmi:bvn*:bvr*:bd*:svnAcer*:pnNitro*AN515-44*:*
+ KEYBOARD_KEY_ef=unknown
+ KEYBOARD_KEY_f0=unknown

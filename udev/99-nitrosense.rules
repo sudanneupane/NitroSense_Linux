@@ -1,0 +1,2 @@
+# Allow local desktop users to control NitroSense WMI sysfs knobs without sudo
+ACTION=="add|change", SUBSYSTEM=="wmi", KERNEL=="7A4DDFE7-5B5D-40B4-8595-4408E0CC7F56", RUN+="/bin/sh -c 'chmod a+w /sys$devpath/fan_mode /sys$devpath/fan_speed_cpu /sys$devpath/fan_speed_gpu /sys$devpath/coolboost /sys$devpath/lcd_overdrive /sys$devpath/kb_backlight_timeout /sys$devpath/kb_zone_color /sys$devpath/kb_all_zones /sys$devpath/kb_zone_enable /sys$devpath/kb_effect /sys$devpath/kb_brightness 2>/dev/null || true'"

@@ -1,0 +1,22 @@
+# Kernel build artifacts
+kernel/*.o
+kernel/*.ko
+kernel/*.mod
+kernel/*.mod.c
+kernel/.*.cmd
+kernel/Module.symvers
+kernel/modules.order
+kernel/.tmp_versions/
+
+# Local bmfdec build directory
+.build_bmfdec/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor / OS clutter
+*.swp
+*.swo
+.DS_Store
