@@ -113,8 +113,7 @@ sudo ./uninstall.sh
 
 ## Credits
 
-* **Project Creator & Hardware Testing:** Sudan Neupane / [@sudanneupane](https://github.com/sudanneupane)
-* **Reverse Engineering & Development:** Built with **Antigravity** and **REA (Reverse Engineer Anything)**
+* **Project Creator, Development, Reverse Engineering and Hardware Testing:** Sudan Neupane / [@sudanneupane](https://github.com/sudanneupane), built with **Antigravity** and **REA (Reverse Engineer Anything)** [morluto/rea](https://github.com/morluto/rea)
 * **BMOF Decompilation Tooling:** [`pali/bmfdec`](https://github.com/pali/bmfdec) (cloned and built locally during `install.sh` if `bmf2mof` is not installed)
 
 ## License
